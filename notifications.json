@@ -1,0 +1,15 @@
+[
+  {
+    "id": 2,
+    "title": "Chào mừng đến SCenter AI Studio",
+    "body": "Cảm ơn bạn đã dùng ứng dụng. Thông báo cập nhật sẽ hiện ở đây.",
+    "date": "20/12/2026"
+  },
+  {
+    "id": 1,
+    "title": "Bản cập nhật mới",
+    "body": "Thêm ghép ảnh, quét chữ và màn chọn ảnh mới.",
+    "date": "20/12/2026",
+    "url": "https://github.com/thaiisme28/SCenter-Update"
+  }
+]

@@ -1,8 +1,15 @@
 [
   {
+    "id": 8,
+    "title": "Ra mắt tính năng SCenter AI Image",
+    "body": "Tạo ảnh AI ngay trên SCenter AI Studio. Cập nhật để trải nghiệm.",
+    "date": "27/12/2026",
+    "url": "https://drive.google.com/file/d/1QDpL0MgdKPByU7CXRbZbI9xgesNJqg5S/view?usp=sharing"
+  },
+  {
     "id": 7,
     "title": "Ra mắt tính năng phân biệt giọng nói ghi âm",
-    "body": "Ghi âm được chuyển đổi giọng nói sang văn bản ngay trên SCenter AI Studio. Phân biệt giọng nói",
+    "body": "Ghi âm được chuyển đổi giọng nói sang văn bản ngay trên SCenter AI Studio. Phân biệt giọng nói.",
     "date": "27/12/2026",
     "url": "https://drive.google.com/file/d/1LAHrC2vQr3MqBcN2Olie2j64C80bNwI2/view?usp=sharing"
   },
